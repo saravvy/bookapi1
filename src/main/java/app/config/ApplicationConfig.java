@@ -41,7 +41,7 @@ public class ApplicationConfig {
                 })
         );
         config.bundledPlugins.enableHttpAllowedMethodsOnRoutes();
-    }
+    } //hej
 
     public static Javalin startServer(int port) {
         SecurityConfig.initializeMembers(HibernateConfig.getEntityManagerFactory());
